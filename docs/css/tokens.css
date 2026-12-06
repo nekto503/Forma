@@ -1,0 +1,54 @@
+/* ============================================================
+   FORMA — design tokens
+   Палитра: молоко, песок, терракота. Никакого синего.
+   ============================================================ */
+
+:root {
+  /* surfaces */
+  --paper:      #F4EEE4;
+  --paper-2:    #EDE4D4;
+  --paper-3:    #E3D7C2;
+  --paper-4:    #D8CAB2;
+  --white:      #FBF7EF;
+
+  /* ink */
+  --ink:        #1D1B17;
+  --ink-soft:   #47433B;
+  --ink-mute:   #756E61;
+  --ink-faint:  #A1988A;
+
+  /* lines */
+  --line:       #D9CDB9;
+  --line-2:     #C7B9A2;
+  --line-ink:   rgba(29, 27, 23, .16);
+
+  /* accents */
+  --clay:       #BC5233;
+  --clay-deep:  #9A3F25;
+  --ember:      #D26A46;
+  --ochre:      #D89A4C;
+  --ochre-soft: #E8C694;
+  --olive:      #8B9368;
+  --olive-soft: #DDE0CB;
+
+  /* type */
+  --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:    'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-serif:   'Instrument Serif', 'Georgia', serif;
+  --font-mono:    'IBM Plex Mono', 'Consolas', monospace;
+
+  /* rhythm */
+  --gutter: clamp(16px, 3.4vw, 52px);
+  --maxw: 1560px;
+  --hdr-h: 76px;
+
+  /* motion */
+  --dur: .45s;
+  --dur-fast: .2s;
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+
+  /* chrome */
+  --shadow-hard: 5px 5px 0 var(--ink);
+  --shadow-soft: 0 18px 40px -28px rgba(29, 27, 23, .55);
+}
