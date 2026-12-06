@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORMA — свободная библиотека веб-компонентов</title>
+<meta name="description" content="FORMA — открытая библиотека готовых HTML, CSS и JavaScript-компонентов. Живые демо, исходный код, свободное использование.">
+<meta name="theme-color" content="#F4EEE4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4EEE4'/%3E%3Crect x='4' y='4' width='11' height='11' fill='%231D1B17'/%3E%3Crect x='18' y='4' width='10' height='10' fill='%23BC5233'/%3E%3Crect x='4' y='18' width='10' height='10' fill='none' stroke='%231D1B17' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/component.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Открытая библиотека · 149 компонентов · лицензия MIT · без регистрации · без зависимостей ·</span>
+    <span>Открытая библиотека · 149 компонентов · лицензия MIT · без регистрации · без зависимостей ·</span>
+    <span>Открытая библиотека · 149 компонентов · лицензия MIT · без регистрации · без зависимостей ·</span>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="hdr__inner">
+    <a class="brand" href="#/" aria-label="FORMA — на главную">
+      <svg class="brand__mark" viewBox="0 0 30 30" aria-hidden="true">
+        <rect x="1" y="1" width="12" height="12" fill="currentColor"/>
+        <rect x="16.5" y="1.5" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="1.5" y="16.5" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="17" y="17" width="11" height="11" fill="var(--clay)"/>
+      </svg>
+      <span class="brand__word">FORMA</span>
+      <span class="brand__sub">библиотека<br>компонентов</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#/" data-nav="/">Главная</a>
+      <a href="#/library" data-nav="/library">Библиотека</a>
+      <a href="#/categories" data-nav="/categories">Категории</a>
+      <a href="#/favorites" data-nav="/favorites">Избранное</a>
+      <a href="#/about" data-nav="/about">О проекте</a>
+    </nav>
+
+    <div class="hdr__tools">
+      <button class="searchbtn" type="button" data-open-search>
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/>
+          <path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <span>Поиск</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <a class="favbtn" href="#/favorites" aria-label="Избранное">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M10 17S2.5 12.4 2.5 7.3A4.1 4.1 0 0 1 10 4.9a4.1 4.1 0 0 1 7.5 2.4C17.5 12.4 10 17 10 17Z" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="favbtn__num" data-fav-count>0</span>
+      </a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" data-burger>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="ftr">
+  <div class="ftr__inner">
+    <div class="ftr__lead">
+      <span class="eyebrow">FORMA — открытый исходный код</span>
+      <p class="ftr__claim">Берите формы.<br>Собирайте <em>своё</em>.</p>
+    </div>
+    <div class="ftr__cols">
+      <div>
+        <h4>Разделы</h4>
+        <a href="#/">Главная</a>
+        <a href="#/library">Библиотека</a>
+        <a href="#/categories">Категории</a>
+        <a href="#/favorites">Избранное</a>
+      </div>
+      <div>
+        <h4>Материалы</h4>
+        <a href="#/library?sort=new">Новое</a>
+        <a href="#/library?sort=popular">Популярное</a>
+        <a href="#/about">О проекте</a>
+        <a href="#/about#license">Лицензия</a>
+      </div>
+      <div>
+        <h4>Категории</h4>
+        <a href="#/library?cat=buttons">Кнопки</a>
+        <a href="#/library?cat=cards">Карточки</a>
+        <a href="#/library?cat=animations">Анимации</a>
+        <a href="#/categories">Все 15 →</a>
+      </div>
+    </div>
+  </div>
+  <div class="ftr__base">
+    <span>© 2026 FORMA</span>
+    <span>Сделано для людей, которые собирают интерфейсы руками</span>
+    <span class="ftr__mark">F / 001</span>
+  </div>
+</footer>
+
+<div class="sheet" data-mobile-menu aria-hidden="true">
+  <div class="sheet__head">
+    <span class="eyebrow">Меню</span>
+    <button class="iconbtn" type="button" data-close-menu aria-label="Закрыть меню">✕</button>
+  </div>
+  <nav class="sheet__nav">
+    <a href="#/"><span>01</span>Главная</a>
+    <a href="#/library"><span>02</span>Библиотека</a>
+    <a href="#/categories"><span>03</span>Категории</a>
+    <a href="#/favorites"><span>04</span>Избранное</a>
+    <a href="#/about"><span>05</span>О проекте</a>
+  </nav>
+  <div class="sheet__cats" data-menu-cats></div>
+</div>
+
+<div class="search" data-search aria-hidden="true">
+  <div class="search__scrim" data-search-close></div>
+  <div class="search__panel" role="dialog" aria-modal="true" aria-label="Поиск по библиотеке">
+    <div class="search__field">
+      <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/>
+        <path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      <input type="text" placeholder="Найти компонент: кнопка, модалка, таблица…" autocomplete="off" data-search-input>
+      <button class="search__esc" type="button" data-search-close>Esc</button>
+    </div>
+    <div class="search__body" data-search-results></div>
+    <div class="search__foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> навигация</span>
+      <span><kbd>Enter</kbd> открыть</span>
+      <span><b data-search-total>149</b> компонентов в библиотеке</span>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" data-toasts aria-live="polite" aria-atomic="false"></div>
+
+<script src="js/core.js"></script>
+<script src="js/data/categories.js"></script>
+<script src="js/data/buttons.js"></script>
+<script src="js/data/cards.js"></script>
+<script src="js/data/navigation.js"></script>
+<script src="js/data/forms.js"></script>
+<script src="js/data/loaders.js"></script>
+<script src="js/data/animations.js"></script>
+<script src="js/data/hover.js"></script>
+<script src="js/data/backgrounds.js"></script>
+<script src="js/data/modals.js"></script>
+<script src="js/data/notifications.js"></script>
+<script src="js/data/dashboards.js"></script>
+<script src="js/data/elements.js"></script>
+<script src="js/data/tables.js"></script>
+<script src="js/data/sliders.js"></script>
+<script src="js/data/other.js"></script>
+<script src="js/highlight.js"></script>
+<script src="js/preview.js"></script>
+<script src="js/zip.js"></script>
+<script src="js/views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

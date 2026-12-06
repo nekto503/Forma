@@ -1,0 +1,36 @@
+<!doctype html>
+<html><body style="margin:0;font:12px monospace;background:#fff">
+<iframe id="f" src="/?dbg=1#/" style="width:390px;height:900px;border:1px solid #ccc"></iframe>
+<pre id="out"></pre>
+<script>
+const f = document.getElementById('f');
+f.addEventListener('load', () => {
+  setTimeout(() => {
+    const d = f.contentDocument;
+    const w = f.contentWindow.innerWidth;
+    const res = {
+      innerWidth: w,
+      scrollWidth: d.documentElement.scrollWidth,
+      bodyScroll: d.body.scrollWidth,
+      offenders: []
+    };
+    d.querySelectorAll('body *').forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.right > w + 1 || r.width > w + 1) {
+        if (r.width > 50) {
+          res.offenders.push({
+            tag: el.tagName.toLowerCase(),
+            cls: (el.className || '').toString().slice(0, 60),
+            w: Math.round(r.width),
+            right: Math.round(r.right),
+            left: Math.round(r.left)
+          });
+        }
+      }
+    });
+    res.offenders = res.offenders.slice(0, 25);
+    document.getElementById('out').textContent = JSON.stringify(res, null, 1);
+  }, 1200);
+});
+</script>
+</body></html>
